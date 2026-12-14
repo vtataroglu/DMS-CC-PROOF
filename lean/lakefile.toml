@@ -1,0 +1,7 @@
+name = "dms"
+version = "0.1.0"
+defaultTargets = ["DMS"]
+
+[[lean_lib]]
+name = "DMS"
+precompileModules = true
